@@ -8,6 +8,6 @@
 > 
 
 - Item F
-> MultiCard: Your slimmest and most secure wallet
+> Your slimmest and most secure wallet
 
 - Jorge Daniel Magana

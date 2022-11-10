@@ -26,7 +26,7 @@
 > - Omid Naqshbandi
 >> (Bio here)
 - Item E
-> Strategy
+> (Strategy)
 - Item F
 > Your slimmest and most secure wallet
 

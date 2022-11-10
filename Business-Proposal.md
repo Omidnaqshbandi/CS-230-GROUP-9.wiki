@@ -11,9 +11,9 @@
 - Item C
 >
 
--Item D
+- Item D
 >
--Item E
+- Item E
 >
 - Item F
 > Your slimmest and most secure wallet

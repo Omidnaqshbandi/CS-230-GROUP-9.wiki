@@ -26,7 +26,7 @@
 > - Omid Naqshbandi
 >> (Bio here)
 - Item E
-> (Strategy)
+> Our closest competitor is a UK based company called Curve Inc. founded in 2016 with over 4 million users but they currently only serve the European Union. What we learned from their start up is that there is a huge market for people who don't want to carry a large amount of cards everywhere they go by the $12 million raised within the first 2 years. The average european carries around 3 cards but the average american has around 5 cards making the US market in theory a little bit more feasible in terms of profitability. Our goal for the first year would be reaching and retaining a sustainable user base to be on track to become profitable within 3 years, because our app doesn't sell data to third parties we'll have to rely on a subscription model for the majority of our features. For our second year we will be focusing on useful budgeting tools behind the subscription to increase user engagement and slowly become the all in one finance app while also releasing a web, macOS, and Windows version of our app in the 2nd half of the year so users can manage their finances in other devices and not just their phones. By our third year we plan in making our subscription model even more enticing by offering rewards such as cashback, fee reimbursements, etc. We will be able to measure the popularity of our apps and certain features with short in app surveys and even provide a way to provide feedback for future features and/or improvements, we will be a community driven app.
 - Item F
 > Your slimmest and most secure wallet
 

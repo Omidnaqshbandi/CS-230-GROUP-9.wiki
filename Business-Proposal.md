@@ -1,5 +1,4 @@
-- Item A
->**MultiCard Inc.**
+**MultiCard Inc.**
 - Item B1
 > Our goal is to simplify the everyday lives of our users by combining finance and technology into one easy to learn and easy to use experience, all while protecting their data and financial information from everyday bad actors whether online or in your local grocery store.
 - Item B2
@@ -18,7 +17,7 @@
 > - Connect Ventures: https://www.connectventures.co/
 - Item D
 > - Jorge Daniel Magana
->> (Bio here)
+>> (Bio here) Jorge 
 > - Syeda Nida Khader
 >> (Bio here)
 > - Adem Hussen

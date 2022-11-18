@@ -1,6 +1,6 @@
 **Our values and beliefs**
 
-We want to create an atmosphere in which "speaking up" and challenges are not only accepted and valued but are also an essential part of our duties, particularly when actions or failures to act are inconsistent with our Code.
+At MultiCard Inc., We want to create an atmosphere in which "speaking up" and challenges are not only accepted and valued but are also an essential part of our duties, particularly when actions or failures to act are inconsistent with our Code.
 
 **Integrity** - By behaving with honesty and integrity and holding ourselves to high ethical standards, we win the confidence of our customers, other stakeholders, communities, and each other. We strive to maintain open, credible, collaborative, and transparent relationships with our clients and regulators.
 

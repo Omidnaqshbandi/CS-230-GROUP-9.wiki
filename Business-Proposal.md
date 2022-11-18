@@ -17,7 +17,7 @@
 > - Connect Ventures: https://www.connectventures.co/
 - Item D
 > - Jorge Daniel Magana
->> (Picture)
+>> ![PXL_20220220_222317831 (4)](https://user-images.githubusercontent.com/36948390/202804620-2bce76db-7e94-430c-9274-07e23afd80c0.jpg)
 >>> Jorge is a former student of Chabot College and a current student of CSU East Bay, he is also one of the leading founders and acting CEO/COO of MultiCard Inc. He is a computer science major with a strong focus in security and privacy while pursuing a minor in finance. Jorge has also received UX Design and Data Analytics Certification from the Grow with Google Program and as an East Bay native he is dedicated in serving his community alongside his fellow founders. Growing up in a low income neighborhood, Jorge was taught the importance of financial responsibility and the importance of security whether it being online or in the real world, these lessons are at the foundation of MutiCard Inc.
 > - Syeda Nida Khader
 >> ![image1](https://user-images.githubusercontent.com/60160145/202801103-f7a2b033-997a-4acf-906c-1a9a614ece99.jpg)

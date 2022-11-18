@@ -1,4 +1,3 @@
-Syeda Nida Khader
 * Core values
 > With MultiCard insights, alerts, and notifications, users can view their spending across all of their accounts on a single platform. Users' MultiCard timeline will show them where, when, and how much money they have spent. Every time they spend, they'll receive optional notifications. The app also provides a categorical breakdown of the user's spending across their MultiCard cards. These features align with the company's core values, providing ease of access to the users and becoming one-stop access for all financial needs.
  

@@ -23,12 +23,17 @@
 
 >> Syeda Nida Khader is the Chief Technological Officer of MultiCard Inc with experience in monitoring technical aspects and operations of the company and strategizing the operations to make sure they are inconsistent with business goals. She is currently a final-year Computer Science student pursuing her undergrad's degree at California State University, East Bay. She finds new technology that provides her with a competitive edge and puts them to use. Nida's strengths include coding, creating apps, and creating creative solutions using artificial intelligence. 
 > - Adem Hussen
+
+>> ![IMG-1062 - Copy7](https://user-images.githubusercontent.com/76826003/202803146-c8ff5d31-01ca-42b0-8945-1e76ea28b96e.jpg)
+
 >> Adem Hussen is a senior student in his last year finishing his Computer Science study at California State Eastbay. He is the Chief Information Officer of MultiCard Inc. where he works with a talented team to make sure that the platform is as secure as possible, while also making it easy to use by anyone who wants to use it. Adem has many years of experience programming and developing software. He has worked with several languages like Python, Java, and C++. He's also interested in Artificial Intelligence and Machine Learning.
 > - Omid Naqshbandi
 >>  Mohammad Naqshbandi is the Chief Financial Officer of MultiCard Inc. His skills in developing financial strategies, creating budgets, communication and problem solving would be a great asset for the company to track cash flow and financial planning as well as analyzing the company's financial strengths and weaknesses and proposing. He is currently a senior in CSU East bay majoring Computer Science. He is educated about the current state of country and world's economic, for he is dedicated to help people be mindful of their finances so they can reach their goals. 
 - Item E
 > Our closest competitor is a UK based company called Curve Inc. founded in 2016 with over 4 million users but they currently only serve the European Union. What we learned from their start up is that there is a huge market for people who don't want to carry a large amount of cards everywhere they go, they were able to raise $12 million within the first 2 years. The average european carries around 3 cards but the average american has around 5 cards making the US market in theory a little bit more feasible in terms of profitability.
->> Our goal for the first year would be reaching and retaining a sustainable user base to be on track to become profitable within 3 years, because our app doesn't sell data to third parties we'll have to rely on a subscription model for the majority of our features. Marketing would also solely involve social media not only because our target demographic would be young adults but because it's also a cost saving measure.
+>> Our goal for the first year wou
+
+ld be reaching and retaining a sustainable user base to be on track to become profitable within 3 years, because our app doesn't sell data to third parties we'll have to rely on a subscription model for the majority of our features. Marketing would also solely involve social media not only because our target demographic would be young adults but because it's also a cost saving measure.
 >>> For our second year we will be focusing on useful budgeting tools behind the subscription to increase user engagement, move free users over, and slowly become the all in one finance app while also releasing a web, macOS, and Windows version of our app in the 2nd half of the year so users can manage their finances in other devices and not just in their phones.
 >>>> By our third year we plan in making our subscription model even more enticing by offering rewards such as cashback and fee reimbursements.
 

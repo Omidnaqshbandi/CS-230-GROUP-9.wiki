@@ -19,7 +19,7 @@
 > - Jorge Daniel Magana
 >> (Picture here) Jorge is a former student of Chabot College and a current student of CSU East Bay, he is also one of the leading founders of MultiCard Inc. He is a computer science major with a strong focus in security and privacy while pursuing a minor in finance. Jorge has also received UX Design and Data Analytics Certification from the Grow with Google Program and as an East Bay native he is dedicated in serving his community alongside his fellow founders. Growing up in a low income neighborhood, Jorge was taught the importance of financial responsibility and the importance of security whether it being online or in the real world, these lessons are at the foundation of MutiCard Inc.
 > - Syeda Nida Khader
->> (Bio here)
+>> Syeda Nida Khader is the Chief Technological Officer of MultiCard Inc with experience in monitoring technical aspects and operations of the company and strategizing the operations to make sure they are inconsistent with business goals. She is currently pursuing a final-year Computer Science student pursuing her undergrad's degree at California State University, East Bay. She finds new technology that provides her with a competitive edge and puts them to use. Nida's strengths include coding, creating apps, and creating creative solutions using artificial intelligence. 
 > - Adem Hussen
 >> (Bio here)
 > - Omid Naqshbandi

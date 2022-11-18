@@ -23,7 +23,7 @@
 > - Adem Hussen
 >> (Bio here)
 > - Omid Naqshbandi
->> (Bio here)
+>>  Mohammad Naqshbandi is the Chief Financial Officer of MultiCard Inc. His skills in developing financial strategies, creating budgets, communication and problem solving would be a great asset for the company to track cash flow and financial planning as well as analyzing the company's financial strengths and weaknesses and proposing. He is currently a senior in CSU East bay majoring Computer Science. He is educated about the current state of country and world's economic, for he is dedicated to help people be mindful of their finances so they can reach their goals. 
 - Item E
 > Our closest competitor is a UK based company called Curve Inc. founded in 2016 with over 4 million users but they currently only serve the European Union. What we learned from their start up is that there is a huge market for people who don't want to carry a large amount of cards everywhere they go, they were able to raise $12 million within the first 2 years. The average european carries around 3 cards but the average american has around 5 cards making the US market in theory a little bit more feasible in terms of profitability.
 >> Our goal for the first year would be reaching and retaining a sustainable user base to be on track to become profitable within 3 years, because our app doesn't sell data to third parties we'll have to rely on a subscription model for the majority of our features. Marketing would also solely involve social media not only because our target demographic would be young adults but because it's also a cost saving measure.

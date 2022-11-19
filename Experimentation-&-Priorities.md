@@ -6,6 +6,7 @@ Since we know that 90% of the startup fail, we are thinking of being in the busi
 Our competent team have a great strategy for the model, so for the first 3-5 years we would be focusing on getting enough users, evolve with the new technology, and add the latest features which means updating our model on a day-to-day basis so it can survive.  
 First year, the whole focus would be towards attracting people to use our service. Our objective is to reach 100k users. To reach there, we would be experimenting different ways. 
  Experiments: 
+
 1-	We would be creating incentives for people to join our service such as offering them a free trial and if they become members, we will offer them small cash back fee. We would also create a monthly raffle within the app with different awards. 
 
 2-	We would join to private meetups to make people aware of our service.

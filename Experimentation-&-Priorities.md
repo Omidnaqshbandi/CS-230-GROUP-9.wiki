@@ -7,10 +7,14 @@ Our competent team have a great strategy for the model, so for the first 3-5 yea
 First year, the whole focus would be towards attracting people to use our service. Our objective is to reach 100k users. To reach there, we would be experimenting different ways. 
  Experiments: 
 1-	We would be creating incentives for people to join our service such as offering them a free trial and if they become members, we will offer them small cash back fee. We would also create a monthly raffle within the app with different awards. 
+
 2-	We would join to private meetups to make people aware of our service.
-3-	We would run ads on social media platforms. Also, we would use some trusted high profiles to use our service and let people know that they use our service. 
+
+3-	We would run ads on social media platforms. Also, we would use some trusted high profiles to use our service and let people know that they use our service.
+ 
 Second year, we would be pushing our user objective to 1M users. We would be doing the following to reach it. 
 	Experiments: 
+
 1-	We would still be doing all we did in the first year, but as our platform grows, we would add new features. 
 2-	We will be surveying our users on monthly basis. Our surveys would be short and will consist set of questions about quality of the app and asking them what new features they see fit to be added. 
 3-	We would also a control group and MultiCard group to ask them how convenient it is to have all your cards within one card. 

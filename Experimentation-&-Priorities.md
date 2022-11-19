@@ -31,7 +31,7 @@ Experiments:
 
 Third year, If we have done everything right in first and second year and reached our objectives, then we would see fit to target another 5M users to add for the 3rd year. 
 	
-	Experiments:
+Experiments:
 
 1-	Continuing first and second years ideas as our company is still young and needs to be sustainable. 
 
@@ -43,7 +43,7 @@ Third year, If we have done everything right in first and second year and reache
  
 For the 4th and 5th year, other than reaching our user-based objective, we would be creating an all-around app that even does your taxes for you. We would call this feature taxes made easy, and users can do their taxes withing the app. We might partner up with turbo tax for this feature and add a discount code if the users go through us to their taxes in turbo tax.
 
-	 As all our team members are majoring in Computer Science, I believe we can create the app initially with no cost; we would need servers to have the app online which nowadays are very cheap. Also, there is a lot of services we can use for free or at a cheap cost to design and run prototype of our app. As per involving customers we would create a website which would the easiest step to market our prototype. In our website we will share our concept and get feedback on the product. We will get pre-sale orders. We will be sharing our progress along videos clips of service to gain trust of our followers. As this would completely something new in the states we would have to carefully design, prioritize, and analyze constantly along with user’s feedback. 
+As all our team members are majoring in Computer Science, I believe we can create the app initially with no cost; we would need servers to have the app online which nowadays are very cheap. Also, there is a lot of services we can use for free or at a cheap cost to design and run prototype of our app. As per involving customers we would create a website which would the easiest step to market our prototype. In our website we will share our concept and get feedback on the product. We will get pre-sale orders. We will be sharing our progress along videos clips of service to gain trust of our followers. As this would completely something new in the states we would have to carefully design, prioritize, and analyze constantly along with user’s feedback. 
 
 ITEM 4
 

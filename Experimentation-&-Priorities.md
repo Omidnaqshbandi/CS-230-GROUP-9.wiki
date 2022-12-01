@@ -8,6 +8,45 @@ Since we know that 90% of the startup fail, we are thinking of being in the busi
 Our competent team have a great strategy for the model, so for the first 3-5 years we would be focusing on getting enough users, evolve with the new technology, and add the latest features which means updating our model on a day-to-day basis so it can survive.  
 First year, the whole focus would be towards attracting people to use our service. Our objective is to reach 100k users. To reach there, we would be experimenting different ways. 
 
+Are we even solving an actual problem that people are facing?
+
+Our main objective would be to create an all-around wallet app that contains all your cards. 
+But you might ask that there is already Apple pay or Samsung pay so what is the need. We understand and this is where our wallet comes into play, through those wallets you can you only pay. But with our app you would be able to access your bank details, send or receive money, go through your statements, and even receive rewards.
+In order to get to that stage. Our team have come up with multiple OKRs which we will run experiments on them. 
+
+OKR 1: Gain awareness public:
+
+1-	Customer interview
+Conduct public interviews with 1000 people.
+The customer interview is almost always the best way to start. It is THE tool to learn more about certain topics and an easy way to validate assumptions. If we could only recommend one experiment, it would always be to get out of the building and talk to your customers. Your customers have the knowledge, you only have assumptions. We conduct customer discovery interviews to get a general overview of who your customers are and what they are trying to get done. In particular, the insights from customer discovery interviews should indicate what problems your customers are experiencing. 
+
+2-	Launch Discovery surveys
+Most startup founders tend to fear getting out of the building and talk to strangers. They compile surveys and questionnaires they can conduct online and send out from behind their computers. Easier, far more comfortable, but the outcome will be averages rather than patterns since you can only ask about things you already know and not uncover things that you don’t know
+
+3-	Create a landing page
+A landing page is ideal to test your idea of your solution and to validate interest from your customer. There are hundreds of ready-made templates available and lots of services to just easily create a landing page if even a template is too technical for you.
+
+4-	Run ADS and social media campaign:
+
+OKR 2: Build a minimum viable product prototype  
+
+1-	Identify five customer pain points for problem-solving
+
+2-	Analyze and review design plan every week
+
+3-	Decreasing onboarding time 
+
+
+OKR 3: Amplify the product launch procedure
+
+1-	Increase NPS score 
+
+2-	Reduce after release bug
+
+3-	Work towards improving the app store rating of the product team
+
+
+
  Experiments: 
 
 1-	We would be creating incentives for people to join our service such as offering them a free trial and if they become members, we will offer them small cash back fee. We would also create a monthly raffle within the app with different awards. 
